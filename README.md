@@ -1,6 +1,6 @@
 # disobedient
 
-[opencode](https://github.com/anomalyco/opencode) with every model request going through disobedient.ai. This repo hosts the release binaries.
+[opencode](https://github.com/anomalyco/opencode) with every model request going through [disobedient.ai](https://disobedient.ai). This repo hosts the release binaries.
 
 Linux and macOS:
 
