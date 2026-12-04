@@ -13,4 +13,4 @@ Windows: download the zip for your CPU from [Releases](https://github.com/disobe
 
 Update with `disobedient upgrade`.
 
-disobedient runs unmodified opencode releases (Copyright (c) 2025 opencode, MIT License). The license is in `THIRD_PARTY_NOTICES.md` in each release archive.
+disobedient runs unmodified opencode releases. The licenses of opencode and the Go code in disobedient's binaries are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
